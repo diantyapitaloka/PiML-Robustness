@@ -21,7 +21,7 @@
 - PiML streamlines the process of "stress testing" by applying multiple perturbation scenarios simultaneously. Hence, this is comprehensive approach ensures that the model is battle-hardened against complex, multi-variable shifts before it reaches production.
 - By quantifying how much performance degrades under various stress tests, you can assign a "Reliability Score" to your pipelining. This metric serves as a high-level KPI for stakeholders to understand the risk associated with deploying the model.
 - Unlike simple data drift, concept drift happens when the very definition of what the model is trying to predict changes over time. PiML’s evaluation tools help visualize whether the model’s learned logic still holds true in a changing environment.
-- In many industries, sensors or manual data entry can introduce random errors into specific variables. PiML allows you to inject synthetic noise into individual features to determine which ones are the primary drivers of model instability.
+- In many industries, sensors or manual data entry can introduce random errors into specific variables. The PiML allows you to inject synthetic noise into individual features to determine which ones are the primary drivers of model instability.
 - Models often rely on specific decision thresholds that may become "brittle" when data like to distributions begin to drift. Evaluating robustness ensures that a minor shift in data doesn't cause a massive spike in false positives or false negatives.
 
 ## 🍟🥗🥪 Algorithm Details 🥪🥗🍟
