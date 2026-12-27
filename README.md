@@ -25,6 +25,7 @@
 - Models often rely on specific decision thresholds that may become "brittle" when data like to distributions begin to drift. Evaluating robustness ensures that a minor shift in data doesn't cause a massive spike in false positives or false negatives.
 - Feature-level sensitivity ranking: PiML can isolate which specific inputs degrade predictions the fastest under stress, helping teams prioritize data-cleaning pipelines, sensor calibration, or stricter input validation on high-risk columns.
 - Subgroup robustness disparity audits: Beyond aggregate metrics, PiML helps check whether perturbations hurt minority cohorts or edge-case segments disproportionately, preventing hidden fairness regressions during stress testing.
+- Retraining and augmentation trade-off analysis: Teams can test whether strategies like adversarial training, noise injection, or feature dropping genuinely improve worst-case stability without sacrificing baseline calibration or overfitting to synthetic corruptions.
 
 ## 🍟🥗🥪 Algorithm Details 🥪🥗🍟
 The robustness test assesses model performance to small changes in the covariate space. It proceeds as follows.
